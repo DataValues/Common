@@ -20,7 +20,7 @@
 		}
 	],
 	"support": {
-		"irc": "irc://irc.freenode.net/wikidata"
+		"irc": "irc://irc.libera.chat/wikidata"
 	},
 	"require": {
 		"php": ">=8.3",
