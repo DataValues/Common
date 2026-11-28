@@ -13,10 +13,6 @@ jobs:
       fail-fast: false
       matrix:
         php:
-          - '7.4'
-          - '8.0'
-          - '8.1'
-          - '8.2'
           - '8.3'
           - '8.4'
           - '8.5'
@@ -53,11 +49,11 @@ jobs:
         coverage: xdebug
 
     - name: Generate coverage
-      if: matrix.php == '7.4'
+      if: matrix.php == '8.3'
       run: vendor/bin/phpunit --coverage-clover coverage.clover
 
     - name: Upload Scrutinizer coverage
-      if: matrix.php == '7.4'
+      if: matrix.php == '8.3'
       uses: sudo-bot/action-scrutinizer@latest
       with:
         cli-args: "--format=php-clover coverage.clover"
