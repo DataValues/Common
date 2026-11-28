@@ -1,4 +1,5 @@
-build: true
+build:
+    image: default-bionic
 inherit: true
 
 tools:
